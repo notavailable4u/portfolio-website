@@ -310,6 +310,55 @@ nav a[aria-current] {
 .contact-strip p:last-child {
   margin-bottom:0
 }
+.resume {
+  /* max-width:52rem; */
+  padding-bottom:3rem;
+  overflow-wrap:anywhere
+}
+.resume .resume-intro {
+  margin-bottom:0;
+}
+.resume .resume-intro h1 {
+  margin-bottom:.0;
+}
+.resume .page-intro {
+  padding-bottom:1.5rem;
+}
+.resume .page-intro h1 {
+  margin-bottom:.5rem
+}
+.resume-contact {
+  display:flex;
+  flex-wrap:wrap;
+  gap:.5rem 1rem;
+}
+.resume section>:last-child {
+  margin-bottom:0
+}
+.resume>section+section {
+  margin-top:clamp(2rem,5vw,3rem)
+}
+.resume h2 {
+  font-size:clamp(1.5rem,3vw,2rem);
+  margin-bottom:1rem;
+  border-bottom:2px solid var(--line);
+}
+.resume-skills p {
+  display:grid;
+  grid-template-columns:12rem 1fr;
+  gap:.15rem 1rem;
+  margin-bottom:.65rem
+}
+.resume ul {
+  margin-block:0 1rem;
+  padding-left:1.25rem
+}
+.resume li+li {
+  margin-top:.45rem
+}
+.resume ul+.job-heading {
+  margin-top:2rem
+}
 .page-intro {
   padding-block:4.5rem 2rem
 }
@@ -453,6 +502,32 @@ video {
   font-weight:300;
   margin-left:auto
 }
+.education p {
+  display:grid;
+  grid-template-columns:1fr max-content;
+  align-items:baseline;
+  column-gap:1rem
+}
+.education b {
+  grid-column:1 / -1
+}
+.job-heading {
+  display:grid;
+  grid-template-columns:1fr auto;
+  align-items:baseline;
+  gap:.45rem 1rem;
+  padding-bottom:.65rem
+}
+.job-heading h3,.job-heading p {
+  margin:0
+}
+.job-heading p,.job-heading i {
+  color:var(--muted);
+  font-size:.9rem
+}
+.job-heading p,.job-heading i:last-child {
+  text-align:right
+}
 .course-list {
   list-style:none;
   margin:1.5rem 0 0;
@@ -562,6 +637,13 @@ nav {
 }
 
 @media(max-width:680px) {
+  .job-heading,.resume-skills p,.resume .education p {
+    grid-template-columns:1fr;
+    gap:.25rem
+  }
+  .job-heading p,.job-heading i:last-child {
+    text-align:left
+  }
   .container,.header-inner {
   width:calc(100% - 2.5rem)
 }
